@@ -32,7 +32,7 @@ A full copy Contributor Covenant Code of Conduct is available in the CODE_OF_CON
 
 Much like the packages that Trove can offer, the Trove is designed to be contributed to and developed dynamically to fit the evolving community needs. To become a contributor to the Package Index, read the CONTRIBUTOR.md file.
 
-For contributions to in the form of new packages, check out the [Creating a Package](Creating a Package) Page.
+For contributions to in the form of new packages, check out the [[Creating a Package]] Page.
 
 Contributions to individual packages are documented by the package itself.
 
