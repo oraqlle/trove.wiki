@@ -10,13 +10,9 @@ Thank you for joining me on my mission to make a large ecosystem of useful packa
 3. [Contributions](#Contributions)
 4. [Credits](#Credits)
 
----
-
 ## About the Trove 
 
 What is the Trove Package Index (TrovePI)? It is (currently) a static website for storing and delivering C++ packages for use by the [DDS Build System](https://github.com/vector-of-bool/dds). A remarkably simple tool for dependency resolution and project management for C and C++ projects. TrovePI is developed independently and aims to help cater to users of the DDS Build System, a rich package environment and development community.
-
----
 
 ## An Open, Open Source Community
 
@@ -26,8 +22,6 @@ The Trove community also aims to be a safe and inclusive community for everyone.
 
 A full copy Contributor Covenant Code of Conduct is available in the CODE_OF_CONDUCT.md file.
 
----
-
 ## Contributions
 
 Much like the packages that Trove can offer, the Trove is designed to be contributed to and developed dynamically to fit the evolving community needs. To become a contributor to the Package Index, read the CONTRIBUTOR.md file.
@@ -36,15 +30,12 @@ For contributions to in the form of new packages, check out the [[Creating a Pac
 
 Contributions to individual packages are documented by the package itself.
 
----
-
 ## A Note from oraqlle
 
 > The Trove Package Index is a personal project that I (oraqlle0 intend to bring to the world. I want this to a viable option for users to consume, distribute and share packages for C++ and I hope people see this too. Please make suggestions, contribute and help me bring a little good to the world.
 >
 > *-* Regards, oraqlle
 
----
 
 ## Credits
 
