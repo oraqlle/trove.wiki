@@ -27,7 +27,14 @@ Hello from the template!
 
 ## Changing File and Directory Names
 
+You can change any of the file and directory names you want that are contained in the src/ directory. If you do change them, you have to update the `#include` macro calls in all the files. 
 
+Additionally, the package.json5 files need to be changed to reflect this.
+
+```json5
+{
+    name: 'insert-your
+```
 
 **Up Next**
 - [[Adding dependencies]]
