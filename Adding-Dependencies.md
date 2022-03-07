@@ -52,7 +52,7 @@ It should look something like below:
 In the library.json5 file (of the library root using your package)
 
 - After the name variable, add the `use:` keyword followed by and array of strings in single quotes.
-- Added the packages namespace followed by a foward slash `/` and then the library you want to you uselike:
+- Added the packages namespace followed by a forward slash `/` and then the library you want to you use:
 
 ```json5
 {
@@ -60,7 +60,8 @@ In the library.json5 file (of the library root using your package)
     uses: [
         'consumed-packages-namespace/consumed-library,
         'another-package-namespace/another-package
-        
+    ]
+}
 ```
 
 It should look something from above
