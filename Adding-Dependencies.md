@@ -18,8 +18,7 @@ You can also confine your search using a glob/fnmatch-style pattern like so:
 dds pkg search 'neo-*'
 ```
 
-This will find packages with the name following the pattern of starting with 'neo-' in its name.
-
+This will find packages with the name following the pattern of starting with 'neo-'.
 ### Adding Package Dependency
 
 In the packahe.json5 file:
@@ -58,10 +57,19 @@ In the library.json5 file (of the library root using your package)
 {
     name: 'library-name',
     uses: [
-        'consumed-packages-namespace/consumed-library,
+        'external-package-namespace/consumed-library,
         'another-package-namespace/another-package
     ]
 }
 ```
 
-It should look something from above
+It should look something like the above.
+
+Finally `#include` the headers that you want to use in the relevant files of your project. This will follow the library/header pattern
+
+eg.
+```cpp
+#include <library-name/header.hpp>
+```
+
+**Note:** The library name is note necessarily the name of the package. See the package authors documentation for what libraires their package contains.
